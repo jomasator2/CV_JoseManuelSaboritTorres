@@ -1,0 +1,280 @@
+% -- Encoding UTF-8 without BOM
+% -- XeLaTeX => PDF (BIBER)
+
+\documentclass[espanol]{cv-style}     % Add 'print' as an option into the square bracket to remove colours from this template for printing.
+                                      % Add 'espanol' as an option into the square bracket to change the date format of the Last Updated Text
+
+\usepackage{graphicx}
+\usepackage{fontawesome5}
+\usepackage{hyperref}
+
+% Cálculo dinámico de la edad (FN: 24-04-1992)
+\newcounter{myage}
+\setcounter{myage}{\numexpr\year-1992\relax}
+\ifnum\month<4\addtocounter{myage}{-1}\else
+\ifnum\month=4\ifnum\day<24\addtocounter{myage}{-1}\fi\fi\fi
+
+\begin{document}
+\header{Jose Manuel}{ Saborit Torres}
+\lastupdated
+%
+%
+%
+\begin{aside}
+\includegraphics[width=4cm]{jmst.jpg}
+\section{Sobre mí}
+~
+\textbf{Edad:} \themyage
+\textbf{Nacionalidad:} Española
+\textbf{Residencia:} Valencia, España
+\section{Idiomas}
+~
+\textbf{Español}: Lengua materna.
+\textbf{Inglés}: Nivel intermedio (sin certificación).
+\textbf{Valenciano}: Nivel intermedio (B2), certificación en curso.
+\section{Contacto}
+~
+(+34) 677093634
+josator2@protonmail.com
+\section{Redes Sociales}
+~
+\renewcommand{\arraystretch}{0.6}%
+\begin{tabular}{cl}
+\href{https://www.linkedin.com/in/josator2}{\textcolor{bluelink}{\fontsize{12pt}{12pt}\faIcon{linkedin}}} & \href{https://www.linkedin.com/in/josator2}{\hspace{3pt}LinkedIn} \\
+\href{https://orcid.org/0000-0002-2445-6075}{\textcolor{green}{\fontsize{12pt}{12pt}\faIcon{orcid}}} & \href{https://orcid.org/0000-0002-2445-6075}{\hspace{3pt}ORCiD}\\
+\href{https://github.com/jomasator2}{\textcolor{black}{\fontsize{12pt}{12pt}\faIcon{github-square}}} & \href{https://github.com/jomasator2}{\hspace{3pt}GitHub}
+\end{tabular}
+\renewcommand{\arraystretch}{1.0}%
+\section{Habilidades}
+~
+Python ~•~ Tensorflow ~•~ PyTorch ~•~ Git ~•~ LaTeX ~•~ BIDS ~•~ Jupyter Notebook
+\section{Intereses}
+~
+Aprendizaje Profundo ~•~ Ciencia de Datos ~•~ Procesamiento digital de imágenes ~•~ Aprendizaje Automático ~•~ Inteligencia Artificial ~•~ Informática
+\end{aside}
+%
+%
+%
+\section{Resumen}
+Experto en inteligencia artificial con una trayectoria demostrada en el desarrollo de algoritmos y soluciones innovadoras en el sector sanitario. Especializado en \textbf{aprendizaje automático}, \textbf{aprendizaje profundo} y \textbf{procesamiento del lenguaje natural}. Posee sólidas capacidades analíticas y de resolución de problemas, con pasión por aprovechar la IA para mejorar los resultados clínicos y la eficiencia sanitaria.
+
+\section{Experiencia}
+\begin{entrylist}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{Actual - 2024}}
+{Fundació per al Foment de la Investigació Sanitària i Biomèdica de la Comunitat Valenciana (Fisabio)}
+{2024 -- Actualidad}
+{Científico de Datos - Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)\\
+\textbf{Proyecto:} En el marco del \href{https://artemisapro.com/}{\textbf{Proyecto ARTEMISA}}, desarrollamos herramientas avanzadas para neurocirugía asistida por realidad aumentada e inteligencia artificial. Esta iniciativa persigue mejorar la precisión y la seguridad quirúrgica mediante tecnologías innovadoras. Mi contribución se centra en:\\
+\begin{itemize}
+    \item \textbf{Desarrollo de modelos de IA para gemelos digitales:} Generación de modelos 3D impulsados por IA a partir de datos de imagen médica para crear gemelos digitales específicos del paciente, permitiendo la planificación quirúrgica personalizada y la simulación en entornos virtuales.
+    \item \textbf{Segmentación de imagen médica:} Desarrollo y entrenamiento de algoritmos de aprendizaje profundo para la segmentación automática de estructuras anatómicas en neuroimagen, apoyando la planificación quirúrgica precisa y la toma de decisiones.
+\end{itemize}
+}
+\end{entrylist}
+
+\begin{entrylist}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2024-2022}}
+{Fundació per al Foment de la Investigació Sanitària i Biomèdica de la Comunitat Valenciana (Fisabio)}
+{Febrero 2022 -- Diciembre 2024}
+{Científico de Datos - Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)\\
+\textbf{Proyecto:} En el marco del \href{https://www.tartaglia.es/}{\textbf{Proyecto Tartaglia}}, hemos desarrollado un ecosistema orientado a facilitar la investigación y el desarrollo de herramientas de IA basadas en datos compartidos de forma colaborativa y segura. Un elemento central es la creación de una red federada como mecanismo clave para contribuir a los bancos de datos y utilizarlos eficazmente. Las tareas principales realizadas incluyen:\\
+\begin{itemize}
+    \item \textbf{Estandarización del almacenamiento de imágenes y metadatos:} Uso del ecosistema XNAT para la recolección de datos. Para el almacenamiento se implementaron los estándares BIDS/MIDS y se empleó \href{https://github.com/BIMCV-CSUSP/dcm2mids}{\textbf{dcm2mids}}, mientras que OMOP-CDM se utilizó para la gestión de metadatos. Este sistema está integrado en la plataforma U-Tile.
+    \item \textbf{Entrenamiento de modelos de aprendizaje automático basados en IA:} Usando IBM Watson como caso de prueba, se realizó el entrenamiento federado de modelos de segmentación de IA para neuroimagen en casos de Deterioro Cognitivo Leve (DCL), a través de la plataforma U-Tile.
+\end{itemize}
+}
+\end{entrylist}
+
+\begin{entrylist}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2022-2021}}
+{Fundació per al Foment de la Investigació Sanitària i Biomèdica de la Comunitat Valenciana (Fisabio)}
+{Enero 2021 -- Febrero 2022}
+{Científico de Datos - Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)\\
+\textbf{Proyecto:} Ampliación de nuevos casos del \textbf{\href{https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/}{conjunto de datos COVID-19}} del Banco de Imágenes Médicas de la Comunitat Valenciana para apoyar el diagnóstico, pronóstico y triaje de pacientes COVID-19 mediante IA aplicada a datos clínico-radiológicos. Las tareas principales incluyen:
+
+\begin{itemize}
+    \item \textbf{Adquisición y anonimización de datos:} Recopilación, anonimización, procesamiento y estandarización de imágenes biomédicas en formato MIDS desde un data lake de SARS-CoV-2. Se consultó la base de datos \href{https://bimcv.cipf.es/}{BIMCV} para seleccionar sujetos y etiquetarlos según los informes radiológicos, almacenándolos en la plataforma XNAT.
+
+    \item \textbf{Curación y almacenamiento estandarizado de datos:} Los datos se curaron siguiendo el estándar MIDS con herramientas como \href{https://github.com/BIMCV-CSUSP/xnat-download}{xnat-download} y \href{https://github.com/BIMCV-CSUSP/dcm2mids}{dcm2mids} y se incorporaron a los conjuntos de datos existentes.
+\end{itemize}
+}
+\end{entrylist}
+
+\begin{entrylist}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2020}}
+{Fundació per al Foment de la Investigació Sanitària i Biomèdica de la Comunitat Valenciana (Fisabio)}
+{Agosto 2020 -- Diciembre 2020}
+{Científico de Datos - Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)\\
+\textbf{Proyecto:} Esta iniciativa tiene como objetivo mejorar el diagnóstico, pronóstico y \href{https://bimcv.cipf.es/bimcv-projects/bimcv-covid19/}{\textbf{triaje de pacientes COVID-19}} mediante IA aplicada a datos clínicos y radiológicos. Tareas principales:
+    \begin{itemize}
+    \item \textbf{Adquisición y anonimización de datos}: Recopilación, anonimización, procesamiento y estandarización de imágenes biomédicas en formato MIDS desde un data lake de SARS-CoV-2. Se consultó la base de datos \href{https://bimcv.cipf.es/}{BIMCV} para seleccionar y etiquetar sujetos según los informes radiológicos.
+    \item \textbf{Curación y almacenamiento estandarizado de datos}: Almacenamiento de imágenes en formato MIDS, categorizadas en tres grupos: casos positivos, negativos y casos de control previos al periodo COVID-19, mediante \href{https://github.com/BIMCV-CSUSP/xnat-download}{xnat-download} y \href{https://github.com/BIMCV-CSUSP/dcm2mids}{dcm2mids}.
+\end{itemize}
+    }
+\end{entrylist}
+
+\begin{entrylist}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2021-2020}}
+{Fundació per al Foment de la Investigació Sanitària i Biomèdica de la Comunitat Valenciana (Fisabio)}
+{Febrero 2020 -- Diciembre 2021}
+{Ingeniero de Inteligencia Artificial - Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)\\
+\textbf{Proyecto:} Participación en el \textbf{proyecto financiado por la CE Deep-Learning y HPC para impulsar aplicaciones biomédicas para la salud} (\href{https://deephealth-project.eu/}{DeepHealth}), bajo el tema ICT-11-2018-2019 ``HPC y Big Data para aplicaciones a gran escala''. Los objetivos del proyecto son: \\
+\begin{itemize}
+
+    \item \textbf{Adquisición y anonimización de datos:} Recopilación, anonimización, procesamiento y estandarización de imágenes biomédicas en formato MIDS a partir de dos conjuntos de datos: uno sobre deterioro cognitivo y otro sobre segmentación lumbar.
+    \item \textbf{IA aplicada a imagen médica:} Aplicación de modelos avanzados de aprendizaje profundo, incluyendo UNET y redes completamente conectadas, para identificar patrones de enfermedad y realizar segmentación anatómica.
+    \item \textbf{Desarrollo y despliegue de redes neuronales:} Uso de las librerías EDDL y ECVL del proyecto para diseñar y entrenar redes neuronales para tareas de imagen médica, específicamente para la predicción de Alzheimer (EA), Deterioro Cognitivo Leve (DCL) y grupos de control, así como para la segmentación de la columna lumbar. Los modelos se desplegaron en plataformas de computación escalable, incluyendo clústeres Kubernetes y servidores Jupyter Notebook.
+\end{itemize}
+}
+\end{entrylist}
+
+\begin{entrylist}
+\entry
+{\scalebox{.8}[1.0]{2019}}
+{Universidad de Valencia}
+{Diciembre 2018 -- Febrero 2019}
+{Técnico Informático - Departamento de Psicología \\
+\textbf{Trabajo realizado:} El Estudio de Neuromarketing del Sabor del Chocolate y Cuantificación EEG explora las respuestas cerebrales de los participantes a diferentes sabores de chocolate mediante electroencefalografía (EEG). A través del análisis de señales cerebrales, busca comprender cómo los estímulos sensoriales relacionados con el gusto influyen en la percepción y preferencia del consumidor. Este estudio involucró las siguientes tareas:
+\begin{itemize}
+    \item \textbf{Diseño del experimento y desarrollo de software:} Desarrollo de protocolos de experimento con el software Open Sesame, integrando transmisión de datos vía TCP al software BitBrain para la sincronización de señales durante las pruebas EEG.
+    \item \textbf{Soporte técnico:} Resolución de problemas técnicos en tiempo real durante el proceso de experimentación.
+    \item \textbf{Procesamiento y análisis de datos:} Procesamiento de los datos recogidos durante la fase experimental, analizando las señales EEG para cuantificar las respuestas de los participantes a los diferentes sabores de chocolate y generar resultados significativos.
+\end{itemize}
+}
+\end{entrylist}
+
+\begin{entrylist}
+\lastentry
+{\scalebox{.8}[1.0]{2019-2017}}
+{Conselleria de Sanitat}
+{Febrero 2017 -- Agosto 2019}
+{Auxiliar de Investigación - Subdirección General de Sistemas Informáticos para la Salud en la Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA). \\
+\textbf{Trabajo realizado:} En este proceso de apoyo a la investigación se estableció el banco de imágenes de la Comunitat Valenciana y se diseñaron los procesos de adquisición, anonimización, procesamiento, curación y almacenamiento en formato MIDS. Se inició el diseño del estándar Medical Imaging Data Structure (MIDS), tomando como base el estándar Brain Imaging Data Structure (BIDS).}
+\end{entrylist}
+%------------------------------------------------
+
+\section{Formación}
+\begin{entrylist}
+\entry
+{\scalebox{.8}[1.0]{2011-2016}}
+{GRADO EN INGENIERÍA INFORMÁTICA}
+{\textbf{Universitat Politècnica de València - UPV}}
+{Mención en Computación}
+%------------------------------------------------
+\lastentry
+{\scalebox{.8}[1.0]{2017-2019}}
+{MÁSTER UNIVERSITARIO EN INTELIGENCIA ARTIFICIAL, RECONOCIMIENTO DE FORMAS E IMAGEN DIGITAL.}
+{\textbf{Universitat Politècnica de València - UPV}}
+{}
+%------------------------------------------------
+\end{entrylist}
+%
+%
+%
+
+%
+%\textbf{}
+%
+\section{Certificados y Cursos}
+\begin{entrylist}
+\lastentry
+{\scalebox{.8}[1.0]{}}
+{Deep Health Winter school}
+{}
+{, Proyecto Deep Health, enero 2022 (27 horas).\\ Aprendizaje con las librerías de deep learning desarrolladas en el proyecto Deep Health}
+\end{entrylist}
+
+\section{Publicaciones}
+
+
+\begin{entrylist}
+
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2022}}
+{Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)}
+{}
+{\textbf{Cov-caldas: A new COVID-19 chest X-
+Ray dataset from state of Caldas-Colombia.}Alzate-Grisales, Jesús Alejandro, et al. Scientific Data 9.1 (2022): 757. Diciembre 2022 DOI: \href{
+https://doi.org/10.1038/s41597-022-01576-z}{
+https://doi.org/10.1038/s41597-022-01576-z}
+}
+
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2021}}
+{Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)}
+{}
+{\textbf{COVID-19 detection in X-ray images using
+convolutional neural networks.} Vayá M de la I, Saborit JM, Montell JA, Pertusa A, Bustos A, Cazorla M, et al. arXiv preprint arXiv:2006.01174. Junio 2021 DOI: \href{
+https://doi.org/10.48550/arXiv.2006.01174
+}{
+https://doi.org/10.48550/arXiv.2006.01174
+}}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{}}
+{Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)}
+{}
+{\textbf{COVID-19 detection in X-ray images using convolutional neural networks.} Arias-Garz{\'o}n, Daniel and Alzate-Grisales, Jes{\'u}s Alejandro and Orozco-Arias, Simon and Arteaga-Arteaga, Harold Brayan and Bravo-Ortiz, Mario Alejandro and Mora-Rubio, Alejandro and Saborit-Torres, Jose Manuel and Serrano, Joaquim {\'A}ngel Montell and de la Iglesia Vay{\'a}, Maria and Cardona-Morales, Oscar and others. Machine Learning with Applications Volume 6, 15. Diciembre 2021 DOI: \href{
+https://doi.org/10.1016/j.mlwa.2021.100138}{
+https://doi.org/10.1016/j.mlwa.2021.100138}}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2020}}
+{Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)}
+{}
+{\textbf{Medical imaging data structure extended to
+multiple modalities and anatomical regions.} Saborit-Torres, J. M. and Saenz-Gamboa, J. J. and Montell, J. À and Salinas, J. M. and Gómez, J. A. and Stefan, I. and Caparrós, M. and García-García, F. and Domenech, J. and Manjón, J. V. and Rojas, G. and Pertusa, A. and Bustos, A. and González, G. and Galant, J. and de la Iglesia-Vayá, M. arXiv preprint arXiv:2010.00434. Septiembre 2020 DOI: \href{
+https://doi.org/10.48550/arXiv.2010.00434}{
+https://doi.org/10.48550/arXiv.2010.00434}}
+\end{entrylist}
+\begin{entrylist}
+%------------------------------------------------
+\entry
+{\scalebox{.8}[1.0]{2019}}
+{Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)}
+{}
+{\textbf{Machine Learning in Magnetic Resonance. Describing the Pathophysiology
+of Lumbar.} Sáez Gamboa, Jhon Jairo ;Domenech Fernandez, Julio ;Alonso
+Manjarres, Antonio ;Saborit Torres, Jose Manuel ;Montell Serrano, Joaquim
+;Gómez Adrian, Jon Ander ;De la Iglesia Vaya, Maria. III Congreso Nacional de
+Jóvenes Investigadores en Biomedicina, Valencia, España. Abril 2019. }
+\entry
+{\scalebox{.8}[1.0]{}}
+{Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)}
+{}
+{\textbf{Detection of cognitive impairment through deep learning techniques in
+magnetic resonance imaging.} Saborit Torres, Jose Manuel ;López Chilet, Álvaro
+;Sánchez Romero, Rafael ;Nadal Almela, Silvia ;Sáez Gamboa, Jhon Jairo ;Montell
+Serrano, Joaquim ;Gómez Adrian, Jon Ander ;De la Iglesia Vaya, Maria. III Congreso
+Nacional de Jóvenes Investigadores en Biomedicina, Valencia, España. Abril 2019.}
+
+\entry
+{\scalebox{.8}[1.0]{2018}}
+{Unidad mixta de imagen biomédica e Inteligencia Artificial (UMIB-IA)}
+{}
+{\textbf{P122 Big Data strategy in the study of structural changes in lumbar spine
+pathology.} Sáez Gamboa, Jhon Jairo ;Domenech Fernandez, Julio ;Alonso
+Manjarres, Antonio ;Saborit Torres, Jose Manuel ;Montell Serrano, Joaquim
+;Peñalver, Lourdes ;Alvarez, Alejandro ;De la Iglesia Vaya, Maria. EUROSPINE, the
+Spine Society of Europe. Barcelona, Cataluña. Septiembre 2018. DOI: \href{https://doi.org/10.7717/peerj-cs.1490}{https://doi.org/10.7717/peerj-cs.1490}}
+%------------------------------------------------
+
+\end{entrylist}
+\section{Competencias Transversales}
+Trabajo en Equipo ~•~ Comunicación Efectiva ~•~ Resolución de Problemas ~•~
+ Adaptabilidad ~•~ Resiliencia y Gestión del Estrés ~•~ Inteligencia Emocional \& Resolución de Conflictos ~•~ Disciplina \& Orientación a Objetivos ~•~ Gestión del Tiempo
+
+
+\end{document}
